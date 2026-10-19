@@ -1,64 +1,113 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400"></a></p>
+# Sistem Monitoring Stok dan Penjualan Real-Time Berbasis Web
 
-<p align="center">
-<a href="https://travis-ci.org/laravel/framework"><img src="https://travis-ci.org/laravel/framework.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+## Tentang Proyek
 
-## About Laravel
+Sistem Monitoring Stok dan Penjualan Real-Time Berbasis Web merupakan aplikasi yang dikembangkan untuk membantu pengelolaan dan pemantauan stok barang serta transaksi penjualan di PT. Netsolutions Infonet.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Proyek ini menggunakan Laravel sebagai framework aplikasi web dan MySQL sebagai basis data. Pada tahap Capstone Project, NEXORA TEAM melanjutkan pengembangan aplikasi dengan merencanakan implementasi algoritma Teunter-Syntetos-Babai (TSB) untuk mendukung prediksi kebutuhan restok berdasarkan data historis penjualan.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Tim Pengembang
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+**NEXORA TEAM — Software Engineering (SE)**
 
-## Learning Laravel
+- Brigita Juniati Mendrofa — Database
+- Nayla Raina Nazhirah — Frontend
+- Muhammad Zidhan Fadillah — Backend
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Teknologi yang Digunakan
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 1500 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- PHP
+- Laravel
+- MySQL
+- HTML, CSS, dan JavaScript sesuai implementasi aplikasi
+- Git dan GitHub untuk pengelolaan kode sumber
 
-## Laravel Sponsors
+## Fitur Aplikasi
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+Fitur aplikasi yang telah dikembangkan meliputi:
 
-### Premium Partners
+- Dashboard
+- Pengelolaan kategori dan produk
+- Pengelolaan pelanggan
+- Pemantauan stok barang
+- Transaksi penjualan
+- Pengelolaan retur
+- Pengelolaan pesanan dan faktur
+- Laporan
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[CMS Max](https://www.cmsmax.com/)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
+### Pengembangan Selanjutnya
 
-## Contributing
+Implementasi algoritma Teunter-Syntetos-Babai (TSB) direncanakan untuk membantu memprediksi kebutuhan restok menggunakan data historis penjualan. Fitur ini akan dikembangkan dan diuji pada tahap Capstone Project.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Repository
 
-## Code of Conduct
+https://github.com/gitabebek2005/sistem-monitoring-stok-penjualan
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## Persyaratan Sistem
 
-## Security Vulnerabilities
+Siapkan perangkat lunak berikut sebelum menjalankan aplikasi:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- PHP dengan versi yang sesuai dengan konfigurasi proyek
+- Composer
+- MySQL
+- Git
+- Node.js dan npm apabila diperlukan untuk mengelola aset frontend
 
-## License
+## Cara Menyiapkan Proyek
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/gitabebek2005/sistem-monitoring-stok-penjualan.git
+cd sistem-monitoring-stok-penjualan
+```
+
+### 2. Instal Dependensi PHP
+
+```bash
+composer install
+```
+
+### 3. Siapkan File Konfigurasi
+
+Salin file `.env.example` menjadi `.env`, kemudian sesuaikan konfigurasi basis data lokal.
+
+Pastikan nama database, username, dan password sesuai dengan konfigurasi MySQL pada komputer masing-masing. Jangan mengunggah file `.env` atau kredensial ke repository.
+
+### 4. Siapkan Database
+
+Buat database lokal melalui MySQL sesuai konfigurasi aplikasi. Periksa struktur tabel dan migration yang tersedia sebelum menjalankan perintah perubahan database. Jika database sudah berisi data, lakukan backup terlebih dahulu.
+
+### 5. Buat Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 6. Siapkan Aset Frontend
+
+Periksa konfigurasi `package.json`. Jika dependensi frontend diperlukan, instal dan jalankan perintah build sesuai script yang tersedia di proyek.
+
+### 7. Jalankan Aplikasi
+
+```bash
+php artisan serve
+```
+
+Buka alamat lokal yang ditampilkan di terminal untuk mengakses aplikasi.
+
+## Pengujian Awal
+
+Setelah aplikasi dijalankan, lakukan pemeriksaan berikut:
+
+- Aplikasi dapat dibuka melalui browser.
+- Koneksi ke database berhasil.
+- Fitur utama dapat diakses.
+- Data stok dan transaksi penjualan dapat ditampilkan.
+- Perubahan atau kendala selama pengujian dicatat oleh tim.
+
+## Pengelolaan Proyek
+
+Pengembangan dilakukan menggunakan Git dan GitHub. Pembagian branch, format commit, dan proses penggabungan kode akan disepakati bersama oleh seluruh anggota tim sebelum diterapkan.
+
+Setiap perubahan kode perlu diuji dan didokumentasikan agar pengembangan fitur baru tidak mengganggu fitur yang sudah berjalan.
